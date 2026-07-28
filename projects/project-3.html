@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Ploter laserowy CNC</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <main class="container page-shell">
+      <a class="back-link" href="../index.html">← Powrót do strony głównej</a>
+      <section class="detail-card">
+        <div class="detail-hero">
+          <div>
+            <h1>Ploter laserowy CNC</h1>
+            <p class="detail-intro">
+              Jeden z moich pierwszych poważnych projektów wykorzystujących sterowanie numeryczne — własna platforma
+              do automatycznego grawerowania przy użyciu głowicy laserowej.
+            </p>
+          </div>
+          <img src="../assets/images/Ploter/miniaturka.jpg" alt="Ploter laserowy CNC" />
+        </div>
+
+        <div class="detail-card">
+          <h2>Opis projektu</h2>
+          <p>
+            Ploter laserowy CNC to jeden z moich pierwszych poważnych projektów wykorzystujących sterowanie numeryczne.
+            Celem projektu było stworzenie niewielkiej platformy umożliwiającej automatyczne wykonywanie rysunków i
+            grawerowanie przy użyciu głowicy laserowej.
+          </p>
+          <p>
+            Konstrukcja pracuje w dwóch osiach — X oraz Y — i posiada obszar roboczy około 190 × 190 mm. Jako narzędzie
+            wykorzystano moduł laserowy o mocy 500 mW, będący pierwotnie rozszerzeniem dla drukarki Creality Ender 3,
+            który po odpowiednim zamontowaniu pozwolił na realizację podstawowych operacji grawerowania.
+          </p>
+          <p>
+            Projekt był rozwijany przez kilka miesięcy i obejmował zarówno projekt mechaniczny, wykonanie elementów
+            konstrukcyjnych, konfigurację elektroniki, jak i uruchomienie całego systemu sterowania.
+          </p>
+
+          <h2>Założenia projektowe</h2>
+          <ul class="detail-list">
+            <li>stworzenie własnej maszyny CNC od podstaw</li>
+            <li>możliwość automatycznego sterowania ruchem osi</li>
+            <li>wykorzystanie standardowych plików G-code</li>
+            <li>możliwość wykonywania prostych grawerów laserowych</li>
+            <li>zastosowanie łatwo dostępnych i niedrogich komponentów</li>
+          </ul>
+
+          <h2>Zakres realizacji</h2>
+          <p>Samodzielnie wykonałem:</p>
+          <ul class="detail-list">
+            <li>projekt mechaniczny konstrukcji</li>
+            <li>wykonanie elementów drukowanych 3D</li>
+            <li>montaż układu osi X i Y</li>
+            <li>integrację elektroniki sterującej</li>
+            <li>konfigurację firmware'u CNC</li>
+            <li>przygotowanie procesu generowania i wysyłania plików G-code</li>
+            <li>testy działania urządzenia oraz kolejne iteracje konstrukcji</li>
+          </ul>
+          <p>
+            Elementy mechaniczne zostały wykonane częściowo z profili i elementów dostępnych na rynku oraz części
+            drukowanych metodą FDM z filamentów PLA i PETG. Do wykonania elementów wykorzystałem drukarkę Creality
+            Ender 3, jednak obecnie w projektach używam nowocześniejszego sprzętu.
+          </p>
+
+          <h2>Wykorzystane technologie</h2>
+          <ul class="detail-list">
+            <li>Arduino UNO</li>
+            <li>CNC Shield</li>
+            <li>sterowniki silników krokowych A4988</li>
+            <li>firmware GRBL</li>
+            <li>Python</li>
+            <li>Inkscape + Laser Tools</li>
+            <li>Grbl Controller</li>
+            <li>druk 3D FDM</li>
+            <li>filamenty PLA i PETG</li>
+            <li>silniki krokowe z demontażu</li>
+          </ul>
+
+          <h2>Proces projektowy i rozwiązane problemy</h2>
+          <p>
+            Pomysł na budowę plotera pojawił się po zapoznaniu się z prostymi konstrukcjami CNC wykorzystującymi
+            podzespoły odzyskane ze starych urządzeń. Pierwsza wersja projektu zakładała znacznie prostszą konstrukcję
+            sterowaną ręcznie, jednak ograniczenia związane z elektroniką i sposobem sterowania sprawiły, że konieczne
+            było całkowite przeprojektowanie rozwiązania.
+          </p>
+          <p>
+            Kolejne iteracje pozwoliły lepiej zrozumieć działanie systemów CNC, sterowania silnikami krokowymi oraz
+            komunikacji pomiędzy komputerem a urządzeniem. Początkowe wersje konstrukcji wykorzystywały mniej odpowiednie
+            materiały i rozwiązania mechaniczne, przez co nie zapewniały wymaganej precyzji oraz niezawodności.
+          </p>
+          <p>
+            Przełomowym etapem było zastosowanie drukarki 3D do wykonywania dedykowanych elementów konstrukcyjnych oraz
+            wykorzystanie CNC Shield z firmware'em GRBL. Pozwoliło to przejść od eksperymentalnej konstrukcji do
+            działającego urządzenia sterowanego standardowym językiem maszyn CNC.
+          </p>
+          <p>
+            Jednym z ograniczeń końcowej wersji była mała moc zastosowanego lasera. Urządzenie dobrze sprawdzało się
+            podczas grawerowania, jednak próby cięcia materiałów takich jak sklejka często prowadziły do przypalania
+            krawędzi i rozwarstwiania materiału. Problemy te wynikały głównie z ograniczeń technologicznych projektu,
+            a ich rozwiązanie wymagałoby zastosowania mocniejszego lasera.
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h2>Galeria zdjęć</h2>
+          <div class="portfolio-grid project-gallery" data-gallery>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/Ploter/IMG_1265.JPG" alt="Ploter laserowy CNC – widok konstrukcji" />
+            </button>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/Ploter/158425954_rozetaploter.jpg.14c455f4a51b4af52178802e9996e3a7.jpg" alt="Ploter laserowy CNC – wykonany grawer" />
+            </button>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/Ploter/921071579_laserpracuje.png.23f5c40c8f91444ee7a9f565f1fe125e.jpg" alt="Ploter laserowy CNC podczas pracy" />
+            </button>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <h2>Rezultat</h2>
+          <p>
+            Efektem projektu jest działający ploter laserowy CNC umożliwiający wykonywanie prostych operacji
+            grawerowania laserowego. Maszyna osiągnęła założony cel, czyli stworzenie własnego urządzenia CNC zdolnego
+            do interpretowania plików G-code i automatycznego sterowania ruchem.
+          </p>
+          <p>Najważniejsze parametry:</p>
+          <ul class="detail-list">
+            <li>obszar roboczy: około 190 × 190 mm</li>
+            <li>liczba osi ruchu: 2 (X/Y)</li>
+            <li>źródło narzędziowe: laser 500 mW</li>
+            <li>sterowanie: Arduino UNO + CNC Shield</li>
+          </ul>
+          <p>
+            Projekt był również ważnym etapem rozwoju umiejętności związanych z projektowaniem mechanicznym,
+            elektroniką, programowaniem mikrokontrolerów oraz prototypowaniem urządzeń mechatronicznych.
+          </p>
+
+          <h2>Film</h2>
+          <iframe
+            width="100%"
+            height="500"
+            src="https://www.youtube.com/embed/0cLWnGvoz5Q"
+            title="Ploter laserowy CNC"
+            frameborder="0"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+
+          <h2>Możliwości dalszego rozwoju</h2>
+          <p>
+            Dalszy rozwój konstrukcji wymagałby przede wszystkim zastosowania mocniejszego źródła laserowego oraz poprawy
+            systemu odprowadzania dymu. Możliwe byłoby również rozbudowanie urządzenia o dodatkową oś Z i wymienne
+            narzędzia umożliwiające pracę nie tylko z laserem. Rozważałem również budowę kolejnej, bardziej przyjaznej
+            użytkownikowi wersji bazującej na zamkniętej komorze.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="gallery-lightbox" data-gallery-lightbox aria-label="Powiększony widok zdjęcia">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Zamknij galerię">×</button>
+      <button type="button" class="lightbox-navigation lightbox-previous" data-lightbox-previous aria-label="Poprzednie zdjęcie">←</button>
+      <figure>
+        <img data-lightbox-image src="" alt="" />
+      </figure>
+      <button type="button" class="lightbox-navigation lightbox-next" data-lightbox-next aria-label="Następne zdjęcie">→</button>
+    </dialog>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

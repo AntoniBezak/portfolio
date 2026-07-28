@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>AICAT B1 – Gąsienicowa platforma terenowa</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <main class="container page-shell">
+      <a class="back-link" href="../index.html">← Powrót do strony głównej</a>
+      <section class="detail-card">
+        <div class="detail-hero">
+          <div>
+            <h1>AICAT B1</h1>
+            <p class="detail-intro">
+              AICAT B1 to autonomicznie rozwijana gąsienicowa platforma terenowa, którą zaprojektowałem
+              i zbudowałem od podstaw. Celem projektu było stworzenie mobilnej maszyny zdolnej do
+              poruszania się po trudnym terenie, z możliwością zdalnego sterowania i transmisji obrazu z
+              kamery pokładowej.
+            </p>
+          </div>
+          <img src="../assets/images/AICAT_B1.JPG" alt="Okładka projektu AICAT B1" />
+        </div>
+
+        <div class="detail-card">
+          <h2>Opis projektu</h2>
+          <p>
+            Prace obejmowały cały proces tworzenia prototypu – od opracowania koncepcji mechanicznej,
+            przez projekt elektroniki i napisanie oprogramowania, aż po wykonanie elementów, montaż,
+            integrację systemów oraz testy w rzeczywistych warunkach. Konstrukcja była rozwijana
+            iteracyjnie, dlatego wiele rozwiązań powstało na podstawie doświadczeń zdobytych podczas
+            kolejnych prób i modyfikacji.
+          </p>
+          <h2>Założenia projektowe</h2>
+          <ul class="detail-list">
+            <li>możliwość poruszania się po nierównym i wymagającym terenie</li>
+            <li>duży zasięg działania – kilka kilometrów</li>
+            <li>zdalne sterowanie z komputera z wnętrza budynku</li>
+            <li>transmisja obrazu z kamery pokładowej</li>
+            <li>możliwość dalszej rozbudowy o systemy autonomiczne i dodatkowe sensory</li>
+          </ul>
+          <h2>Zakres realizacji</h2>
+          <p>
+            W ramach projektu samodzielnie wykonałem projekt mechaniczny platformy, konstrukcję podwozia
+            gąsienicowego, architekturę elektroniki, dobór napędów i sterowników, stworzenie
+            oprogramowania sterującego, integrację mechaniki, elektroniki i informatyki, wykonanie
+            elementów metodą druku 3D FDM, montaż, uruchomienie prototypu oraz testy terenowe.
+          </p>
+          <h2>Wykorzystane technologie</h2>
+          <ul class="detail-list">
+            <li>Raspberry Pi 4B</li>
+            <li>ESP32-S3</li>
+            <li>magistrale I²C i UART</li>
+            <li>sterownik silników HAT-MDD10</li>
+            <li>C/C++, Python, OpenCV, YOLO</li>
+            <li>projektowanie CAD, druk 3D FDM</li>
+          </ul>
+          <h2>Proces projektowy i rozwiązane problemy</h2>
+          <p>
+            Jednym z największych wyzwań było opracowanie odpowiedniego układu napędowego. Po kilku
+            iteracjach konstrukcji zdecydowałem się zastąpić pierwsze rozwiązanie gotowymi silnikami z
+            przekładniami pochodzącymi z wkrętarek, co poprawiło niezawodność, prędkość i czas pracy na
+            jednym ładowaniu. Kolejnym problemem był zasilacz elektroniki, który rozdzieliłem na dwa
+            niezależne moduły, aby zapewnić stabilną pracę kamery i napędu.
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h2>Galeria zdjęć</h2>
+          <div class="portfolio-grid project-gallery" data-gallery>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/aicat1.JPG" alt="AICAT B1 – widok z boku" />
+            </button>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/aicat2.JPG" alt="AICAT B1 – detal konstrukcji" />
+            </button>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/aicat3.JPG" alt="AICAT B1 – testy w terenie" />
+            </button>
+            <button type="button" class="gallery-thumbnail" data-gallery-image>
+              <img src="../assets/images/aicat4.jpg" alt="AICAT B1 – zbliżenie na układ napędowy" />
+            </button>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <h2>Wyniki projektu</h2>
+          <p>
+            Efektem projektu jest w pełni działający prototyp mobilnej platformy terenowej AICAT B1.
+            Najważniejsze osiągnięte parametry:
+          </p>
+          <ul class="detail-list">
+            <li>zasięg: 1640 metrów w trudnym terenie</li>
+            <li>średnia prędkość: 1,2 km/h</li>
+            <li>dodatkowy udźwig: 3,5 kg</li>
+            <li>masa całkowita: 13,5 kg</li>
+          </ul>
+          <p>
+            Platformę można sterować z komputera praktycznie z dowolnego miejsca na świecie dzięki
+            transmisji obrazu z kamery pokładowej i komunikacji przez sieć komórkową.
+          </p>
+          <h2>Filmy</h2>
+          <div class="detail-grid">
+            <div>
+              <iframe
+                width="100%"
+                height="315"
+                src="https://www.youtube.com/embed/hFWdrHkKInk"
+                title="AICAT B1 film 1"
+                frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div>
+              <iframe
+                width="100%"
+                height="315"
+                src="https://www.youtube.com/embed/4AiE-oJMeP4"
+                title="AICAT B1 film 2"
+                frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog class="gallery-lightbox" data-gallery-lightbox aria-label="Powiększony widok zdjęcia">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Zamknij galerię">×</button>
+      <button type="button" class="lightbox-navigation lightbox-previous" data-lightbox-previous aria-label="Poprzednie zdjęcie">←</button>
+      <figure>
+        <img data-lightbox-image src="" alt="" />
+      </figure>
+      <button type="button" class="lightbox-navigation lightbox-next" data-lightbox-next aria-label="Następne zdjęcie">→</button>
+    </dialog>
+    <script src="../js/script.js"></script>
+  </body>
+</html>
