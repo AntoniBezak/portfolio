@@ -10,7 +10,7 @@
   --accent-soft: rgba(31, 122, 107, 0.12);
   --border: rgba(19, 33, 45, 0.12);
   --shadow: 0 20px 60px rgba(19, 33, 45, 0.08);
-  --hero-offset: clamp(-2000px, -700px, 20px);
+  --hero-offset: clamp(-700px, -38vw, -220px);
 }
 
 :root[data-theme='dark'] {
@@ -91,6 +91,7 @@ img {
 .site-nav a {
   color: var(--muted);
   font-size: 0.95rem;
+  white-space: nowrap;
 }
 
 .site-nav a:hover,
@@ -132,9 +133,10 @@ img {
 .hero-banner img {
   display: block;
   width: 100%;
+  aspect-ratio: 2.13 / 1;
   height: auto;
   min-height: 420px;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center center;
   background: var(--surface-strong);
 }
@@ -176,6 +178,31 @@ img {
 .hero-copy .hero-highlights li {
   background: rgba(255, 255, 255, 0.14);
   border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-project-link {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 999px;
+  background: rgba(7, 19, 27, 0.62);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero-project-link:hover,
+.hero-project-link:focus-visible {
+  background: var(--accent-strong);
+  transform: translateY(-2px);
 }
 
 .eyebrow {
@@ -511,6 +538,16 @@ h3 {
   margin-top: 1rem;
 }
 
+.detail-card > .detail-card {
+  margin-top: 1.2rem;
+}
+
+iframe {
+  display: block;
+  max-width: 100%;
+  border: 0;
+}
+
 .detail-list {
   padding-left: 1.1rem;
 }
@@ -535,24 +572,115 @@ h3 {
   .portfolio-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .hero-copy {
+    margin-left: clamp(-340px, -28vw, -120px);
+  }
 }
 
 @media (max-width: 680px) {
+  .container {
+    width: min(100% - 1.5rem, 1120px);
+  }
+
   .nav-bar {
     flex-direction: column;
     align-items: flex-start;
+    padding: 0.8rem 0;
   }
 
   .site-nav {
-    gap: 0.7rem;
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+    scrollbar-width: thin;
+  }
+
+  .theme-toggle {
+    align-self: stretch;
   }
 
   .hero-overlay {
-    padding: 1rem;
+    align-items: flex-end;
+    padding: 1rem 0.75rem;
+    background: linear-gradient(180deg, transparent 25%, rgba(7, 19, 27, 0.82) 100%);
+  }
+
+  .hero-banner img {
+    min-height: 540px;
+    object-position: 63% center;
   }
 
   .hero-copy {
     padding: 1.1rem;
+    width: 100%;
+    margin: 0 0 2.9rem;
+    border-radius: 1rem;
+  }
+
+  .hero-project-link {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    font-size: 0.76rem;
+  }
+
+  .hero-actions {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .step-card,
+  .service-card,
+  .contact-card,
+  .detail-card {
+    padding: 1.15rem;
+    border-radius: 1rem;
+  }
+
+  .project-card {
+    padding: 0;
+  }
+
+  .project-card img,
+  .gallery-thumbnail img {
+    height: 200px;
+  }
+
+  .page-shell {
+    padding: 1.5rem 0 3rem;
+  }
+
+  .detail-hero {
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .detail-hero img {
+    width: 100%;
+  }
+
+  .detail-card > .detail-card {
+    margin-top: 1rem;
+  }
+
+  .detail-grid iframe {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .detail-card > iframe {
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
 
   .gallery-lightbox {
@@ -572,5 +700,6 @@ h3 {
 
   .footer-bar {
     flex-direction: column;
+    gap: 0.25rem;
   }
 }
