@@ -14,16 +14,25 @@
     <header class="site-header">
       <div class="container nav-bar">
         <a class="logo" href="#home">Antoni Bezak</a>
-        <nav class="site-nav" aria-label="Nawigacja strony">
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-navigation"
+        >
+          Menu
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Nawigacja strony">
           <a href="#about">O mnie</a>
           <a href="#process">Jak pracuję</a>
           <a href="#services">Usługi</a>
           <a href="#portfolio">Portfolio</a>
           <a href="#contact">Kontakt</a>
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Przełącz motyw">
+            🌙 Tryb ciemny
+          </button>
         </nav>
-        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Przełącz motyw">
-          🌙 Tryb ciemny
-        </button>
       </div>
     </header>
 
