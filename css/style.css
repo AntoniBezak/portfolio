@@ -84,8 +84,13 @@ img {
 
 .site-nav {
   display: flex;
+  align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
+}
+
+.nav-toggle {
+  display: none;
 }
 
 .site-nav a {
@@ -584,46 +589,82 @@ iframe {
   }
 
   .nav-bar {
-    flex-direction: column;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
     padding: 0.8rem 0;
   }
 
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
   .site-nav {
+    grid-column: 1 / -1;
     width: 100%;
-    flex-wrap: nowrap;
-    gap: 1rem;
-    overflow-x: auto;
-    padding-bottom: 0.2rem;
-    scrollbar-width: thin;
+    display: grid;
+    gap: 0.25rem;
+    padding-top: 0.7rem;
+  }
+
+  .site-nav[hidden] {
+    display: none;
+  }
+
+  .site-nav a {
+    padding: 0.65rem 0.25rem;
+    font-size: 1rem;
   }
 
   .theme-toggle {
-    align-self: stretch;
+    width: 100%;
+    margin-top: 0.35rem;
+  }
+
+  .hero-banner {
+    display: flex;
+    flex-direction: column;
   }
 
   .hero-overlay {
-    align-items: flex-end;
-    padding: 1rem 0.75rem;
-    background: linear-gradient(180deg, transparent 25%, rgba(7, 19, 27, 0.82) 100%);
+    position: static;
+    display: block;
+    order: 2;
+    padding: 0;
+    background: #07131b;
   }
 
   .hero-banner img {
-    min-height: 540px;
+    order: 1;
+    min-height: 0;
+    height: 250px;
+    aspect-ratio: auto;
     object-position: 63% center;
   }
 
   .hero-copy {
-    padding: 1.1rem;
+    max-width: none;
+    padding: 1.4rem 1rem;
     width: 100%;
-    margin: 0 0 2.9rem;
-    border-radius: 1rem;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    backdrop-filter: none;
   }
 
   .hero-project-link {
-    right: 0.75rem;
-    bottom: 0.75rem;
-    font-size: 0.76rem;
+    display: none;
   }
 
   .hero-actions {
