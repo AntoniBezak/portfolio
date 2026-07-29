@@ -39,7 +39,10 @@
     <main id="home">
       <section class="hero hero-banner-section">
         <div class="hero-banner">
-          <img src="hero-banner.jpg" alt="Banner z warsztatem prototypowym" />
+          <picture>
+            <source media="(max-width: 680px)" srcset="hero-banner-smartphone.jpg" />
+            <img src="hero-banner.jpg" alt="Banner z warsztatem prototypowym" />
+          </picture>
           <div class="hero-overlay">
             <div class="hero-copy">
               <h1>Od pomysłu do działającego prototypu</h1>
